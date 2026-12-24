@@ -13,9 +13,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a75ede10e5` | السلام علیکم! | assalaam alaikum! | hello |  |
 | `16f4c7caff` | وعلیکم السلام! | vaalaikum assalaam! | hello (the answer) |  |
 | `f3f11ff6c2` | آداب! | aadaab! | hello (a gentle, old-fashioned one) |  |
-| `e83bf8bd41` | میرا نام عائشہ ہے۔ | meraa naam aaishaa hai. | my name is {Ali/Ayesha} |  |
-| `090058e1f0` | عائشہ ہے۔ | aaishaa hai. | part of: my name is {Ali/Ayesha} |  |
-| `7896fa8b4e` | ہے | hai | example in the note for: my name is {Ali/Ayesha} |  |
+| `e83bf8bd41` | میرا نام عائشہ ہے۔ | meraa naam aaishaa hai. | my name is Ayesha |  |
+| `090058e1f0` | عائشہ ہے۔ | aaishaa hai. | part of: my name is Ayesha |  |
+| `7896fa8b4e` | ہے | hai | example in the note for: my name is Ayesha |  |
 | `c67e9a722a` | آپ کا نام کیا ہے؟ | aap kaa naam kyaa hai? | what's your name? (politely) |  |
 | `61b0701504` | کیا ہے؟ | kyaa hai? | part of: what's your name? (politely) |  |
 | `67b9ed16b9` | آپ | aap | example in the note for: what's your name? (politely) |  |
@@ -45,8 +45,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5450460007` | کوئی بات نہیں۔ | koee baat naheeⁿ. | you're welcome; never mind |  |
 | `4915c63ffc` | پھر ملیں گے! | pʰir mileⁿ ge! | see you again! |  |
 | `ca5271e66f` | شب بخیر۔ | shab bakhair. | good night |  |
-| `0a1e400e8e` | وعلیکم السلام! میرا نام عائشہ ہے۔ آپ کا نام کیا ہے؟ | vaalaikum assalaam! meraa naam aaishaa hai. aap kaa naam kyaa hai? | conversation: Hello! My name is {Ali/Ayesha}. What's your name? |  |
-| `ec9d546992` | میرا نام سارہ ہے۔ آپ سے مل کر خوشی ہوئی۔ | meraa naam saaraa hai. aap se mil kar khushee huee. | conversation: My name is {Hassan/Sara}. Nice to meet you. |  |
+| `0a1e400e8e` | وعلیکم السلام! میرا نام عائشہ ہے۔ آپ کا نام کیا ہے؟ | vaalaikum assalaam! meraa naam aaishaa hai. aap kaa naam kyaa hai? | conversation: Hello! My name is Ayesha. What's your name? |  |
+| `ec9d546992` | میرا نام سارہ ہے۔ آپ سے مل کر خوشی ہوئی۔ | meraa naam saaraa hai. aap se mil kar khushee huee. | conversation: My name is Sara. Nice to meet you. |  |
 | `028ce817bb` | مَیں ٹھیک ہوں، شکریہ۔ اور آپ؟ | maiⁿ Tʰeek hooⁿ, shukriyaa. aur aap? | conversation: I'm fine, thank you. And you? |  |
 | `11b3f6ad93` | مَیں بھی ٹھیک ہوں۔ پھر ملیں گے! | maiⁿ bʰee Tʰeek hooⁿ. pʰir mileⁿ ge! | conversation: I'm fine too. See you again! |  |
 
@@ -644,7 +644,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `cbb08dbefd` | اچھا، اللہ حافظ! | achchʰaa, allaah haafiz! | OK, bye! |  |
 | `5e1af26dbd` | ہیلو! کیا مَیں حسن سے بات کر سکتی ہوں؟ | hailo! kyaa maiⁿ hasan se baat kar saktee hooⁿ? | conversation: Hello! Can I speak to Hassan? |  |
 | `093afa42d4` | وہ ابھی گھر پر نہیں ہے۔ کون بول رہا ہے؟ | voh abʰee gʰar par naheeⁿ hai. kaun bol rahaa hai? | conversation: He isn't at home right now. Who's speaking? |  |
-| `7bb9fdb52c` | مَیں عائشہ ہوں۔ | maiⁿ aaishaa hooⁿ. | conversation: It's {Ali/Ayesha}. |  |
+| `7bb9fdb52c` | مَیں عائشہ ہوں۔ | maiⁿ aaishaa hooⁿ. | conversation: It's Ayesha. |  |
 | `ab3cec6a74` | آواز نہیں آ رہی۔ زور سے بولیے! | aavaaz naheeⁿ aa rahee. zor se bolie! | conversation: I can't hear you. Speak louder, please! |  |
 | `590357dadc` | کوئی بات نہیں، مَیں بعد میں فون کروں گی۔ | koee baat naheeⁿ, maiⁿ baad meⁿ fon karooⁿ gee. | conversation: Never mind, I'll call later. |  |
 | `5ea32b36fa` | ٹھیک ہے۔ اللہ حافظ! | Tʰeek hai. allaah haafiz! | conversation: All right. Bye! |  |

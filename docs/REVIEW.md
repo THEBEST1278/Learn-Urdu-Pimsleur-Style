@@ -52,3 +52,10 @@ These are the things the author is least sure of:
 | ہزاروں خواہشیں ایسی | Ghalib's two lines: right to the letter? |
 | خداوند میرا چوپان ہے | Psalm 23 in the old Urdu Bible: right to the letter? |
 | the voices | Asad and Uzma (ur-PK). Where do they go wrong? |
+
+## Spellings for the voices
+
+Every recording was compared with the guide. 17 words came out wrong, mostly a short vowel guessed wrong (*is*, this, for
+اُس *us*, that; *dhoka*, a trick, for دکھا *dikʰaa*, show). The voices also stumble over most vowel marks, so they get those
+words in letters that sound right; the screen keeps the normal spelling. The list is `SAY` in [tools/ur.py](../tools/ur.py).
+Still not quite right: امی *ammee* (close to *ummee*) and کھلی *kʰulee* (close to *kʰilee*), good ones for a native recording.

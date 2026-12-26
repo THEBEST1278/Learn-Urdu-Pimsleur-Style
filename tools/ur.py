@@ -27,6 +27,30 @@ def word_key(text, start, end):
     return re.sub(f'[^{LETTERS}]', '', norm(text[start:end]))
 
 
+# Words the voices (Asad and Uzma, ur-PK) get wrong as written: most short vowels are not written, and they guess. They
+# also stumble over most vowel marks (اُس is read as is), so these are mostly spelled with letters. Only the voices get
+# these spellings; the screen shows the normal ones. Found by comparing every recording with the guide.
+SAY = {
+    'اُس': 'اوس',  # us, that (was: is, this)
+    'اِسے': 'اسے',  # ise (was: asi)
+    'کِیا': 'کییا',  # kiyaa (was: kana)
+    'کافی': 'کوفی',  # kofee
+    'چھٹی': 'چھٹٹی',  # chʰuTTee (was: chaTee)
+    'قسمت': 'کسمت',  # qismat (was: qasmat)
+    'سِم': 'سم',  # sim (was: sanam)
+    'بَل': 'بلل',  # bal (was: bil)
+    'باس': 'بوس',  # bos (was: bas)
+    'دکھا': 'دیکا',  # dikʰaa, show (was: dhoka, a trick)
+    'دکھائیے': 'دیکھائیے',  # dikʰaaie (was: dke)
+    'بلائیے': 'بولائیے',  # bulaaie (was: bilaa)
+    'چلو': 'چَلو',  # chalo (was: chiloo)
+    'پکّا': 'پکا',  # pakkaa (was: pakkua)
+    'مِل': 'مل',  # mil
+    'میل': 'مِیل',  # mel, harmony (was: meel)
+    'مِیل': 'میل',  # meel, a mile (was: mel)
+}
+
+
 def tts(text):
-    """What the voices are given: the text as it is."""
-    return text
+    """What the voices are given: the same words in the same order, those in SAY spelled as they are said."""
+    return WORD_RE.sub(lambda m: SAY.get(norm(m.group(0)), m.group(0)), text)

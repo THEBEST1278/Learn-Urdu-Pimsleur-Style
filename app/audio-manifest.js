@@ -276,8 +276,6 @@ window.AUDIO = {
  "اُس کا نام سارہ ہے۔": "04ab4cdfab",
  "اُس کا پانی ہے": "81f23d90a4",
  "اُس کے بعد۔": "a4c5478003",
- "اُن": "6e8a093af6",
- "اُون": "770778dfd6",
  "اِس": "68518f1e32",
  "اِس سے اچھا۔": "3d45a5481f",
  "اِس لیے۔": "0a6ecef623",
@@ -2104,6 +2102,7 @@ window.AUDIO = {
  "پھر۔": "8b6c57b0a1",
  "پھل": "b741f7d6f8",
  "پھلی": "2bd26ec828",
+ "پھول": "a46e9d43e3",
  "پہ": "df12e02df8",
  "پہ آتی ہے دعا بن کے تمنا میری": "0371c980fa",
  "پہ دم نکلے": "f6b6a03a21",
@@ -2894,4 +2893,4 @@ window.AUDIO = {
  "یے": "079d587f1e"
 };
 // Every file the offline download fetches, both voices, in bytes.
-window.AUDIO_BYTES = 82666944;
+window.AUDIO_BYTES = 82665072;

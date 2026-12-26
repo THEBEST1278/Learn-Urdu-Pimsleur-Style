@@ -77,8 +77,8 @@
       words: [W('دن', null, "a day"), W('دین', null, "religion, faith")] },
     { key: 'mil', title: 'مِل، مِیل', note: "mil, meet; meel, a mile.",
       words: [W('مِل', null, "meet"), W('مِیل', null, "a mile")] },
-    { key: 'un', title: 'اُن، اُون', note: "un, them: a short u, as in put. oon, wool: a long oo, as in moon.",
-      words: [W('اُن', null, "them, those"), W('اُون', null, "wool")] },
+    { key: 'phal', title: 'پھل، پھول', note: "pʰal, fruit: a short a, as in about. pʰool, a flower: a long oo, as in moon.",
+      words: [W('پھل', null, "fruit"), W('پھول', null, "a flower")] },
   ];
 
   // Sounds a beginner would guess wrong. Shown on the Long and short page, one card each.

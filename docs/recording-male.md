@@ -456,7 +456,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ca9f49d0ce` | یہ میری دوست ہے۔ | yeh meree dost hai. | this is my friend (a woman) |  |
 | `f48a114cd4` | بڑا خاندان۔ | baRaa khaandaan. | a big family |  |
 | `bd0f314330` | میرے والدین پاکستان میں رہتے ہیں۔ | mere vaalidain paakistaan meⁿ rehte haiⁿ. | my parents live in Pakistan |  |
-| `87bc031043` | چچا جان۔ | chaachaa jaan. | uncle (father's younger brother) |  |
+| `87bc031043` | چچا جان۔ | chachaa jaan. | uncle (father's younger brother) |  |
 | `1fc85d18df` | جان | jaan | example in the note for: uncle (father's younger brother) |  |
 | `3a3b56b397` | انکل | ankal | example in the note for: uncle (father's younger brother) |  |
 | `ef91d2d0ab` | بھائی! | bʰaaee! | brother! (calling a man) |  |

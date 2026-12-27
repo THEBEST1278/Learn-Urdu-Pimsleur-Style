@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 953 recorded so far.
+For a woman: these are the forms a woman says. 0 of 985 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1148,3 +1148,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1a6778ddf5` | الف مد | alif madd | name of آ (letter) |  |
 | `3589b1d242` | ہمزہ | hamzaa | name of ئ ـئـ ء (letter) |  |
 | `fcf970bb58` | کوئی | koee | example for ئ ـئـ ء: some, any |  |
+
+## Short texts
+
+| File name | Urdu | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `6ec1233cbd` | کھلا ہے | kʰulaa hai | Signs in town: Open |  |
+| `90fc66bcf8` | آج بند ہے | aaj band hai | Signs in town: Closed today |  |
+| `721fef521e` | باہر کا راستہ | baahar kaa raastaa | Signs in town: Exit |  |
+| `3b625c9fb2` | باتھ روم | baatʰ room | Signs in town: Toilet |  |
+| `7b7c3b886d` | دوائی کی دکان | davaaee kee dukaan | Signs in town: Pharmacy |  |
+| `4323ea2b74` | السلام علیکم! میرا نام عائشہ ہے۔ | assalaam alaikum! meraa naam aaishaa hai. | Ayesha introduces herself: Hello! My name is Ayesha. |  |
+| `23d095e0a4` | مَیں لاہور میں رہتی ہوں۔ | maiⁿ laahaur meⁿ rehtee hooⁿ. | Ayesha introduces herself: I live in Lahore. |  |
+| `41fb1553f6` | مَیں تیس سال کی ہوں، اور مَیں استانی ہوں۔ | maiⁿ tees saal kee hooⁿ, aur maiⁿ ustaanee hooⁿ. | Ayesha introduces herself: I'm thirty, and I'm a teacher. |  |
+| `e1a0f402a4` | میری شادی ہو گئی ہے، اور میرے دو بچے ہیں۔ | meree shaadee ho gaee hai, aur mere do bachche haiⁿ. | Ayesha introduces herself: I'm married and I have two children. |  |
+| `a02f9fbd7c` | بازار جاؤ، پلیز۔ | baazaar jaao, pleez. | A shopping list: Please go to the market. |  |
+| `bacd5566e8` | ہمیں روٹی، دودھ اور انڈے چاہیے۔ | hameⁿ roTee, doodʰ aur anDe chaahie. | A shopping list: We need bread, milk and eggs. |  |
+| `f4621ccd4e` | اور ایک کلو ٹماٹر۔ | aur ek kilo TamaaTar. | A shopping list: And a kilo of tomatoes. |  |
+| `397766c018` | مچھلی مت لینا، بہت مہنگی ہے۔ | machʰlee mat lenaa, bahut mehngee hai. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `30f5eac7e2` | شکریہ! شام کو ملتے ہیں۔ | shukriyaa! shaam ko milte haiⁿ. | A shopping list: Thank you! See you this evening. |  |
+| `18c78730a5` | السلام علیکم! مَیں ابھی کراچی میں ہوں۔ | assalaam alaikum! maiⁿ abʰee karaachee meⁿ hooⁿ. | A message from Karachi: Hi! I'm in Karachi now. |  |
+| `051fece31c` | مَیں پہلی بار یہاں آئی ہوں، یہ بہت خوبصورت ہے۔ | maiⁿ pehlee baar yahaaⁿ aaee hooⁿ, yeh bahut khoobsoorat hai. | A message from Karachi: This is my first time here, and it's very beautiful. |  |
+| `35e573c32f` | کل مَیں عجائب گھر گئی۔ | kal maiⁿ ajaaib gʰar gaee. | A message from Karachi: Yesterday I went to the museum. |  |
+| `13afad258f` | کھانا بہت مزیدار ہے، اور سستا ہے۔ | kʰaanaa bahut mazedaar hai, aur sastaa hai. | A message from Karachi: The food is very good, and it's cheap. |  |
+| `0b420c57d1` | کل بارش ہو گی، اِس لیے مَیں ہوٹل میں رہوں گی۔ | kal baarish ho gee, is lie maiⁿ hoTal meⁿ rahooⁿ gee. | A message from Karachi: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `26ebd0bbe2` | مجھے تمہاری یاد آتی ہے! | mujʰe tumhaaree yaad aatee hai! | A message from Karachi: I miss you! |  |
+| `aa00a74527` | السلام علیکم، بیٹا! آج تم کیسے ہو؟ | assalaam alaikum, beTaa! aaj tum kaise ho? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `34b796aef5` | امی کہتی ہیں کہ تمہیں بخار ہے۔ | ammee kehtee haiⁿ ke tumheⁿ bukhaar hai. | A message from Grandma: Your mum says you have a fever. |  |
+| `3a9f76b506` | چائے پیو اور بہت سوؤ۔ | chaae piyo aur bahut so'o. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `5c2c8bbdaa` | کل کام پر مت جاؤ۔ | kal kaam par mat jaao. | A message from Grandma: Don't go to work tomorrow. |  |
+| `e1c82b4032` | مَیں تمہارے لیے دعا کرتی ہوں۔ | maiⁿ tumhaare lie duaa kartee hooⁿ. | A message from Grandma: I'm praying for you. |  |
+| `4e20b83077` | جلدی ٹھیک ہو جاؤ! خدا تمہیں برکت دے! | jaldee Tʰeek ho jaao! khudaa tumheⁿ barkat de! | A message from Grandma: Get well soon. God bless you! |  |
+| `56f0b4f6ba` | ایک دن، سارہ بازار گئی۔ | ek din, saaraa baazaar gaee. | The lost wallet: One day Sara went to the market. |  |
+| `06f8fc738e` | اچانک اُس نے کہا: "میرا بٹوا کہاں ہے؟" | achaanak us ne kahaa: "meraa baTuaa kahaaⁿ hai?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `eda0571c1d` | اُسے بہت فکر ہوئی۔ | use bahut fikr huee. | The lost wallet: She was very worried. |  |
+| `e7daa7fb0c` | ایک آدمی نے کہا: "کیا یہ آپ کا بٹوا ہے؟" | ek aadmee ne kahaa: "kyaa yeh aap kaa baTuaa hai?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `8495bf91df` | "ہاں! شکریہ!" سارہ نے کہا۔ | "haaⁿ! shukriyaa!" saaraa ne kahaa. | The lost wallet: “Yes! Thank you!” said Sara. |  |
+| `01aa0b5f41` | آخر میں وہ خوش تھی۔ "خدا کا شکر ہے!" | aakhir meⁿ voh khush tʰee. "khudaa kaa shukr hai!" | The lost wallet: In the end she was happy. “Thank God!” |  |

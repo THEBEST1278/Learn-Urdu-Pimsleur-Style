@@ -21,6 +21,7 @@
   // Every word of the course and how it is said: word guide, word guide, ... in the order of the Urdu alphabet.
   const WORDS = {};
   for (const pair of `
+سوؤ so'o, تمہارے tumhaare, کیفے kaife, اُسے use, آدمی aadmee, پلیز pleez, انڈے anDe, ہمیں hameⁿ, لینا lenaa, مہنگی mehngee, کھلا kʰulaa,
 آ aa, آؤ aao, آؤٹ aauT, آؤں aaooⁿ, آئی aaee, آئیڈیا aaiDiyaa, آئیں aaeⁿ, آئیے aaie, آئے aae, آباد aabaad,
 آتا aataa, آتی aatee, آج aaj, آخر aakhir, آخری aakhiree, آداب aadaab, آدھا aadʰaa, آرام aaraam, آسان aasaan,
 آلو aaloo, آمد aamad, آمدید aamdeed, آمین aameen, آنے aane, آواز aavaaz, آٹھ aaTʰ, آپ aap, آہستہ aahistaa,

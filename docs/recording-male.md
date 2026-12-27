@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 953 recorded so far.
+For a man: these are the forms a man says. 0 of 969 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1148,3 +1148,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1a6778ddf5` | الف مد | alif madd | name of آ (letter) |  |
 | `3589b1d242` | ہمزہ | hamzaa | name of ئ ـئـ ء (letter) |  |
 | `fcf970bb58` | کوئی | koee | example for ئ ـئـ ء: some, any |  |
+
+## Short texts
+
+| File name | Urdu | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `6ec1233cbd` | کھلا ہے | kʰulaa hai | Signs in town: Open |  |
+| `90fc66bcf8` | آج بند ہے | aaj band hai | Signs in town: Closed today |  |
+| `721fef521e` | باہر کا راستہ | baahar kaa raastaa | Signs in town: Exit |  |
+| `3b625c9fb2` | باتھ روم | baatʰ room | Signs in town: Toilet |  |
+| `7b7c3b886d` | دوائی کی دکان | davaaee kee dukaan | Signs in town: Pharmacy |  |
+| `920d7302c5` | السلام علیکم! معاف کرنا، دیر ہو گئی۔ | assalaam alaikum! maaf karnaa, der ho gaee. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `12e0802db5` | بہت بارش ہو رہی ہے۔ | bahut baarish ho rahee hai. | A friend who's late: It's raining a lot. |  |
+| `21e85046b7` | مَیں بس میں ہوں۔ | maiⁿ bas meⁿ hooⁿ. | A friend who's late: I'm on the bus. |  |
+| `dd1c65fe5b` | مَیں دس منٹ میں کیفے میں آ رہا ہوں۔ | maiⁿ das minaT meⁿ kaife meⁿ aa rahaa hooⁿ. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `27f827362c` | مجھے بہت بھوک لگی ہے! بعد میں ملتے ہیں! | mujʰe bahut bʰook lagee hai! baad meⁿ milte haiⁿ! | A friend who's late: I'm very hungry! See you soon! |  |
+| `56f0b4f6ba` | ایک دن، سارہ بازار گئی۔ | ek din, saaraa baazaar gaee. | The lost wallet: One day Sara went to the market. |  |
+| `06f8fc738e` | اچانک اُس نے کہا: "میرا بٹوا کہاں ہے؟" | achaanak us ne kahaa: "meraa baTuaa kahaaⁿ hai?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `eda0571c1d` | اُسے بہت فکر ہوئی۔ | use bahut fikr huee. | The lost wallet: She was very worried. |  |
+| `e7daa7fb0c` | ایک آدمی نے کہا: "کیا یہ آپ کا بٹوا ہے؟" | ek aadmee ne kahaa: "kyaa yeh aap kaa baTuaa hai?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `8495bf91df` | "ہاں! شکریہ!" سارہ نے کہا۔ | "haaⁿ! shukriyaa!" saaraa ne kahaa. | The lost wallet: “Yes! Thank you!” said Sara. |  |
+| `01aa0b5f41` | آخر میں وہ خوش تھی۔ "خدا کا شکر ہے!" | aakhir meⁿ voh khush tʰee. "khudaa kaa shukr hai!" | The lost wallet: In the end she was happy. “Thank God!” |  |

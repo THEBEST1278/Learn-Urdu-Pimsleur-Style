@@ -720,3 +720,19 @@ return {
   "یے": L("please (the polite ending)", []),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "کھلا": { en: "open", match: ["open"] },
+  "کیفے": { en: "a café", match: ["café"] },
+  "پلیز": { en: "please", match: ["please"] },
+  "ہمیں": { en: "to us (ہمیں چاہیے: we need)", match: [] },
+  "انڈے": { en: "eggs", match: ["eggs"] },
+  "لینا": { en: "to take, to buy (مت لینا: don't buy)", match: ["buy"] },
+  "مہنگی": { en: "expensive", match: ["expensive"] },
+  "سوؤ": { en: "sleep!", match: ["sleep"] },
+  "تمہارے": { en: "your (تمہارے لیے: for you)", match: [] },
+  "کہا": { en: "said", match: ["said"] },
+  "اُسے": { en: "to him, to her", match: [] },
+  "آدمی": { en: "a man", match: ["a man"] },
+});
